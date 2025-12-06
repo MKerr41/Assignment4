@@ -1,0 +1,13 @@
+//models/contact.model.js
+//Author: Mason Kerr
+//Student ID: 301517873
+const mongoose = require('mongoose');
+
+//Schema for contacts
+const contactSchema = new mongoose.Schema({
+  firstname: { type: String, required: true},
+  lastname: { type: String, required: true},
+  email: { type: String, required: true}
+}, { timestamps: true });
+
+module.exports = mongoose.model('Contact', contactSchema);
